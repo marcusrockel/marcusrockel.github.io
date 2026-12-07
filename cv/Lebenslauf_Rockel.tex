@@ -1,0 +1,68 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[left=2cm,right=2cm,top=1.7cm,bottom=1.7cm]{geometry}
+\usepackage{xcolor,titlesec,tabularx}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{gray}{0.35}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-6pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\newlength{\hintw}\setlength{\hintw}{2.7cm}
+\newcommand{\cvitem}[2]{\noindent\begin{tabularx}{\textwidth}{@{}p{\hintw}@{\hspace{8pt}}X@{}}\leavevmode{\small\textcolor{accent}{#1}} & #2\end{tabularx}\par\vspace{2pt}}
+\newcommand{\pub}[2]{\cvitem{}{#1\newline{\small\color{accent!80!black} #2}}}
+\hyphenation{Ab-hän-gig-keits-ma-ße Ab-hän-gig-keit Rang-kor-re-la-tio-nen Dub-let-ten-be-rei-ni-gung Fi-nanz-markt-for-schung In-fra-struk-tur Ex-tre-mal-pro-ble-me Wirt-schafts-wis-sen-schaft-ler}
+\begin{document}
+{\Huge\bfseries Marcus Rockel}\\[3pt]
+{\large Postdoktorand, Abteilung für Quantitative Finanzmarktforschung, Universität Freiburg}\\[4pt]
+{\small \href{mailto:marcus.rockel@finance.uni-freiburg.de}{marcus.rockel@finance.uni-freiburg.de} \quad·\quad \href{https://marcusrockel.github.io}{marcusrockel.github.io} \quad·\quad ORCID \href{https://orcid.org/0009-0005-1818-3831}{0009-0005-1818-3831}}
+\vspace{2pt}
+
+\section{Beruflicher Werdegang}
+\cvitem{seit 01/2026}{\textbf{Postdoktorand}, Abteilung für Quantitative Finanzmarktforschung, Universität Freiburg}
+\cvitem{07/2021--12/2025}{\textbf{Wissenschaftlicher Mitarbeiter (Doktorand)}, Abteilung für Quantitative Finanzmarktforschung, Universität Freiburg}
+\cvitem{seit 03/2022}{\textbf{Freiberuflicher Data Engineer}\newline{\small Datenmigration und -integration: Extraktion, Validierung, unscharfe Dublettenbereinigung und Record Linkage; LLM-basierte Klassifikation und Entity Matching auf lokaler GPU-Infrastruktur}}
+\cvitem{10/2018--06/2021}{\textbf{(Senior) Technical Consultant}, NTT Data DACH\newline{\small Data Analytics und Big Data Engineering}}
+
+\section{Ausbildung}
+\cvitem{2021--2025}{\textbf{Promotion (Dr.\ rer.\ nat.) in Mathematik}, Universität Freiburg\newline{\small Dissertation: \emph{Chatterjee's rank correlation and classical concordance: copula perspectives, bounds, and computation}}}
+\cvitem{2016--2018}{\textbf{M.Sc.\ Mathematik}, Universität Bonn\newline{\small Masterarbeit: \emph{Dimensional improvements of functional inequalities for log-concave distributions} (Betreuer: Matthias Erbar)}}
+\cvitem{2012--2016}{\textbf{B.Sc.\ Mathematik}, Universität Bonn}
+
+\section{Forschungsinteressen}
+\cvitem{}{Copulas und Abhängigkeitsmodellierung; exakte Regionen und scharfe Ungleichungen zwischen Rangkorrelationen und Abhängigkeitsmaßen; Chatterjees Rangkorrelation und Maße funktionaler Abhängigkeit; positive Abhängigkeit und stochastische Ordnungen; Methoden des optimalen Transports für Extremalprobleme; formale Verifikation statistischer Resultate in Lean\,4.}
+
+\section{Ausgewählte Artikel}
+\pub{The exact region between Chatterjee's $\xi$ and Blomqvist's $\beta$}{J.\ I.\ Orenday Lares, M.\ Rockel. \emph{Operations Research Letters} 71, 107585, 2027.}
+\pub{The exact region and an inequality between Chatterjee's and Spearman's rank correlations}{J.\ Ansari, M.\ Rockel. \emph{Journal of Multivariate Analysis} 214, 105630, 2026.}
+\pub{On the exact region between Chatterjee's rank correlation and Spearman's footrule}{M.\ Rockel. \emph{Journal of Computational and Applied Mathematics}, 117466, 2026.}
+\pub{Dependence properties of bivariate copula families}{J.\ Ansari, M.\ Rockel. \emph{Dependence Modeling} 12(1), 20240002, 2024.}
+\pub{An empirical study on new model-free multi-output variable selection methods}{J.\ Ansari, E.\ Lütkebohmert, M.\ Rockel. SMPS 2024, \emph{Advances in Intelligent Systems and Computing}, 9--17, Springer, 2024.}
+
+\section{Ausgewählte Preprints}
+\pub{The exact Spearman rho--footrule region via optimal transport with applications to finite rankings, mixability, and Chatterjee's rank correlation}{J.\ Ansari, M.\ Rockel. arXiv:2608.20176, 2026.}
+\pub{Kendall and Spearman bounds for Chatterjee's rank correlation under positive dependence}{M.\ Rockel. arXiv:2606.22074, 2026.}
+\pub{Measures of association for approximating copulas}{M.\ Rockel. arXiv:2505.08045, 2025.}
+
+\cvitem{}{\small\emph{Vollständige Liste der Publikationen und Preprints: \href{https://marcusrockel.github.io/\#publications}{marcusrockel.github.io}}}
+
+\section{Software und formale Verifikation}
+\cvitem{leanify}{\LaTeX-Paket (\href{https://ctan.org/pkg/leanify}{CTAN}), das die Mathematik eines Artikels in Lean\,4-Aussagen übersetzt.}
+\cvitem{lean-verifications}{Lean\,4-Formalisierungen der Hauptresultate meiner Artikel, ein Supplement pro Paper, automatisch geprüft per CI (\href{https://corrram.github.io/lean-verifications/}{corrram.github.io/lean-verifications}).}
+\cvitem{copula (Lean\,4)}{Wiederverwendbare Lean\,4-Bibliothek zur Copula-Theorie, auf der die Supplements aufbauen.}
+\cvitem{copul (Python)}{Open-Source-Paket zum Rechnen mit bivariaten Copulas und Abhängigkeitsmaßen (\href{https://pypi.org/project/copul/}{PyPI}).}
+
+\section{Lehre}
+\cvitem{seit 2023}{Python für Wirtschaftswissenschaftler (Vorlesung), Universität Freiburg}
+\cvitem{2022--2023}{Statistik (Übungen), Universität Freiburg}
+\cvitem{2021--2023}{Mathematische Methoden der Wirtschafts- und Finanzwissenschaften (Übungen), Universität Freiburg}
+\cvitem{2013--2017}{Studentische Hilfskraft (Tutor), Mathematisches Institut und Institut für Angewandte Mathematik, Universität Bonn}
+
+\section{Kenntnisse}
+\cvitem{Programmierung}{Python, R, Julia, Matlab, SQL, Java/Scala; Lean\,4; \LaTeX}
+\cvitem{Sprachen}{Deutsch (Muttersprache), Englisch (verhandlungssicher)}
+
+\end{document}
